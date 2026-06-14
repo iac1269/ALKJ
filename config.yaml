@@ -1,0 +1,9 @@
+model:
+  provider: volcengine
+  endpoint_id: "ep-20260610234625-8hfnmw"
+  access_key_id: "apikey-20260610234136-mvmfl"
+  secret_access_key: "WXpBd01tTmpOVGxqTW1NMU5EZzVabUV6Wm1JelptSmpaVEV6TW1WbVptUQ=="
+search:
+  provider: parallel
+channel:
+  type: clickclack

@@ -1,0 +1,532 @@
+﻿{
+    "skills":  {
+                   "entries":  {
+                                   "1password":  {
+                                                     "enabled":  true
+                                                 },
+                                   "apple-notes":  {
+                                                       "enabled":  false
+                                                   },
+                                   "apple-reminders":  {
+                                                           "enabled":  false
+                                                       },
+                                   "bear-notes":  {
+                                                      "enabled":  false
+                                                  },
+                                   "blogwatcher":  {
+                                                       "enabled":  false
+                                                   },
+                                   "blucli":  {
+                                                  "enabled":  false
+                                              },
+                                   "camsnap":  {
+                                                   "enabled":  false
+                                               },
+                                   "clawhub":  {
+                                                   "enabled":  true
+                                               },
+                                   "coding-agent":  {
+                                                        "enabled":  true
+                                                    },
+                                   "discord":  {
+                                                   "enabled":  false
+                                               },
+                                   "eightctl":  {
+                                                    "enabled":  false
+                                                },
+                                   "gemini":  {
+                                                  "enabled":  false
+                                              },
+                                   "gh-issues":  {
+                                                     "enabled":  true
+                                                 },
+                                   "gifgrep":  {
+                                                   "enabled":  false
+                                               },
+                                   "github":  {
+                                                  "enabled":  true
+                                              },
+                                   "gog":  {
+                                               "enabled":  false
+                                           },
+                                   "goplaces":  {
+                                                    "enabled":  false
+                                                },
+                                   "himalaya":  {
+                                                    "enabled":  false
+                                                },
+                                   "imsg":  {
+                                                "enabled":  false
+                                            },
+                                   "mcporter":  {
+                                                    "enabled":  true
+                                                },
+                                   "model-usage":  {
+                                                       "enabled":  false
+                                                   },
+                                   "nano-pdf":  {
+                                                    "enabled":  true
+                                                },
+                                   "obsidian":  {
+                                                    "enabled":  false
+                                                },
+                                   "openai-whisper":  {
+                                                          "enabled":  true
+                                                      },
+                                   "openai-whisper-api":  {
+                                                              "enabled":  false
+                                                          },
+                                   "openhue":  {
+                                                   "enabled":  false
+                                               },
+                                   "oracle":  {
+                                                  "enabled":  true
+                                              },
+                                   "ordercli":  {
+                                                    "enabled":  false
+                                                },
+                                   "peekaboo":  {
+                                                    "enabled":  false
+                                                },
+                                   "sag":  {
+                                               "enabled":  false
+                                           },
+                                   "session-logs":  {
+                                                        "enabled":  true
+                                                    },
+                                   "sherpa-onnx-tts":  {
+                                                           "enabled":  false
+                                                       },
+                                   "slack":  {
+                                                 "enabled":  false
+                                             },
+                                   "songsee":  {
+                                                   "enabled":  false
+                                               },
+                                   "sonoscli":  {
+                                                    "enabled":  false
+                                                },
+                                   "spotify-player":  {
+                                                          "enabled":  true
+                                                      },
+                                   "summarize":  {
+                                                     "enabled":  false
+                                                 },
+                                   "things-mac":  {
+                                                      "enabled":  false
+                                                  },
+                                   "tmux":  {
+                                                "enabled":  false
+                                            },
+                                   "trello":  {
+                                                  "enabled":  false
+                                              },
+                                   "video-frames":  {
+                                                        "enabled":  true
+                                                    },
+                                   "voice-call":  {
+                                                      "enabled":  false
+                                                  },
+                                   "wacli":  {
+                                                 "enabled":  false
+                                             },
+                                   "xurl":  {
+                                                "enabled":  false
+                                            },
+                                   "agent-autonomy-kit":  {
+                                                              "enabled":  true
+                                                          },
+                                   "self-improving-agent":  {
+                                                                "enabled":  true
+                                                            },
+                                   "self-improving":  {
+                                                          "enabled":  true
+                                                      },
+                                   "agent-orchestrator":  {
+                                                              "enabled":  true
+                                                          },
+                                   "auto-updater":  {
+                                                        "enabled":  false
+                                                    },
+                                   "cron-mastery":  {
+                                                        "enabled":  true
+                                                    },
+                                   "desktop-control":  {
+                                                           "enabled":  true
+                                                       },
+                                   "free-ride":  {
+                                                     "enabled":  true
+                                                 },
+                                   "multi-search-engine":  {
+                                                               "enabled":  true
+                                                           },
+                                   "openclaw-mission-control":  {
+                                                                    "enabled":  true
+                                                                },
+                                   "proactive-agent":  {
+                                                           "enabled":  true
+                                                       },
+                                   "scrapling-official":  {
+                                                              "enabled":  true
+                                                          },
+                                   "web-search-plus":  {
+                                                           "enabled":  true
+                                                       },
+                                   "browser-automation":  {
+                                                              "enabled":  true
+                                                          },
+                                   "canvas":  {
+                                                  "enabled":  true
+                                              },
+                                   "diagram-maker":  {
+                                                         "enabled":  true
+                                                     },
+                                   "freeride":  {
+                                                    "enabled":  true
+                                                },
+                                   "healthcheck":  {
+                                                       "enabled":  true
+                                                   },
+                                   "meme-maker":  {
+                                                      "enabled":  true
+                                                  },
+                                   "node-connect":  {
+                                                        "enabled":  true
+                                                    },
+                                   "node-inspect-debugger":  {
+                                                                 "enabled":  true
+                                                             },
+                                   "notion":  {
+                                                  "enabled":  true
+                                              },
+                                   "productivity":  {
+                                                        "enabled":  true
+                                                    },
+                                   "python-debugpy":  {
+                                                          "enabled":  true
+                                                      },
+                                   "skill-creator":  {
+                                                         "enabled":  true
+                                                     },
+                                   "spike":  {
+                                                 "enabled":  true
+                                             },
+                                   "taskflow":  {
+                                                    "enabled":  true
+                                                },
+                                   "taskflow-inbox-triage":  {
+                                                                 "enabled":  true
+                                                             },
+                                   "weather":  {
+                                                   "enabled":  true
+                                               },
+                                   "ai-workflow-automation":  {
+                                                                  "enabled":  true
+                                                              },
+                                   "automation-workflows":  {
+                                                                "enabled":  true
+                                                            },
+                                   "skill-vetter":  {
+                                                        "enabled":  true
+                                                    },
+                                   "elite-longterm-memory":  {
+                                                                 "enabled":  false
+                                                             },
+                                   "human-like-memory":  {
+                                                             "enabled":  false
+                                                         },
+                                   "nexo-brain":  {
+                                                      "enabled":  false
+                                                  }
+                               }
+               },
+    "wizard":  {
+                   "lastRunAt":  "2026-06-12T09:33:31.223Z",
+                   "lastRunVersion":  "2026.6.5",
+                   "lastRunCommand":  "doctor",
+                   "lastRunMode":  "local"
+               },
+    "meta":  {
+                 "lastTouchedVersion":  "2026.6.5",
+                 "lastTouchedAt":  "2026-06-12T14:50:19.686Z"
+             },
+    "agents":  {
+                   "defaults":  {
+                                    "workspace":  "C:\\Users\\12696\\.openclaw\\workspace",
+                                    "models":  {
+                                                   "volcengine-agent-plan/doubao-seed-2.0-pro":  {
+
+                                                                                                 },
+                                                   "volcengine-agent-plan/ark-code-latest":  {
+
+                                                                                             },
+                                                   "volcengine-agent-plan/deepseek-v4-pro":  {
+
+                                                                                             },
+                                                   "deepseek/deepseek-v4-pro":  {
+
+                                                                                },
+                                                   "deepseek/deepseek-v4-flash":  {
+
+                                                                                  },
+                                                   "ollama/deepseek-r1:8b":  {
+
+                                                                             },
+                                                   "volcengine-direct/ep-20260614175632-2dt66":  {
+
+                                                                                                 },
+                                                   "moonshot/moonshot-v1-128k":  {
+
+                                                                                 }
+                                               },
+                                    "model":  {
+                                                  "primary":  "moonshot/moonshot-v1-128k",
+                                                  "fallbacks":  [
+                                                                    "volcengine-agent-plan/doubao-seed-2.0-pro",
+                                                                    "volcengine-agent-plan/deepseek-v4-pro",
+                                                                    "ollama/deepseek-r1:8b"
+                                                                ]
+                                              },
+                                    "memorySearch":  {
+                                                         "provider":  "ollama",
+                                                         "model":  "nomic-embed-text"
+                                                     }
+                                }
+               },
+    "gateway":  {
+                    "mode":  "local",
+                    "auth":  {
+                                 "mode":  "token",
+                                 "token":  "ec668ed09012650e26fb7db445df8925dffd6f4541f0da1d"
+                             },
+                    "port":  18790,
+                    "bind":  "loopback",
+                    "tailscale":  {
+                                      "mode":  "off",
+                                      "resetOnExit":  false
+                                  },
+                    "controlUi":  {
+                                      "allowInsecureAuth":  true
+                                  },
+                    "nodes":  {
+                                  "denyCommands":  [
+                                                       "camera.snap",
+                                                       "camera.clip",
+                                                       "screen.record",
+                                                       "contacts.add",
+                                                       "calendar.add",
+                                                       "reminders.add",
+                                                       "sms.send",
+                                                       "sms.search"
+                                                   ]
+                              }
+                },
+    "session":  {
+                    "dmScope":  "per-channel-peer"
+                },
+    "tools":  {
+                  "profile":  "coding",
+                  "web":  {
+                              "search":  {
+                                             "provider":  "parallel-free",
+                                             "enabled":  true
+                                         }
+                          }
+              },
+    "plugins":  {
+                    "entries":  {
+                                    "openai":  {
+                                                   "enabled":  true
+                                               },
+                                    "codex":  {
+                                                  "enabled":  true
+                                              },
+                                    "parallel":  {
+                                                     "enabled":  true
+                                                 },
+                                    "byteplus":  {
+                                                     "enabled":  true
+                                                 },
+                                    "ollama":  {
+                                                   "enabled":  true
+                                               },
+                                    "openclaw-weixin":  {
+                                                            "enabled":  true
+                                                        },
+                                    "deepseek":  {
+                                                     "enabled":  true
+                                                 },
+                                    "qwen":  {
+                                                 "enabled":  true
+                                             },
+                                    "memory-core":  {
+                                                        "config":  {
+                                                                       "dreaming":  {
+                                                                                        "enabled":  true
+                                                                                    }
+                                                                   }
+                                                    }
+                                }
+                },
+    "auth":  {
+                 "profiles":  {
+
+                              }
+             },
+    "models":  {
+                   "providers":  {
+                                     "volcengine-agent-plan":  {
+                                                                   "baseUrl":  "https://ark.cn-beijing.volces.com/api/plan/v3",
+                                                                   "apiKey":  "ark-bad98d71-4e0a-475c-8faa-fe6b41e58f51-8b967",
+                                                                   "api":  "openai-completions",
+                                                                   "models":  [
+                                                                                  {
+                                                                                      "id":  "ark-code-latest",
+                                                                                      "name":  "ark-code-latest",
+                                                                                      "contextWindow":  256000,
+                                                                                      "maxTokens":  32000,
+                                                                                      "input":  [
+                                                                                                    "text",
+                                                                                                    "image"
+                                                                                                ]
+                                                                                  },
+                                                                                  {
+                                                                                      "id":  "doubao-seed-2.0-pro",
+                                                                                      "name":  "doubao-seed-2.0-pro",
+                                                                                      "contextWindow":  256000,
+                                                                                      "maxTokens":  65536,
+                                                                                      "input":  [
+                                                                                                    "text",
+                                                                                                    "image"
+                                                                                                ]
+                                                                                  },
+                                                                                  {
+                                                                                      "id":  "deepseek-v4-pro",
+                                                                                      "name":  "deepseek-v4-pro",
+                                                                                      "contextWindow":  1024000,
+                                                                                      "maxTokens":  65536,
+                                                                                      "input":  [
+                                                                                                    "text"
+                                                                                                ]
+                                                                                  }
+                                                                              ]
+                                                               },
+                                     "ollama":  {
+                                                    "baseUrl":  "http://localhost:11434/v1",
+                                                    "apiKey":  "ollama",
+                                                    "api":  "openai-completions",
+                                                    "models":  [
+                                                                   {
+                                                                       "id":  "deepseek-r1:8b",
+                                                                       "name":  "DeepSeek-R1 8B 本地",
+                                                                       "contextWindow":  131072,
+                                                                       "maxTokens":  8192
+                                                                   }
+                                                               ]
+                                                },
+                                     "deepseek":  {
+                                                      "baseUrl":  "https://api.deepseek.com/v1",
+                                                      "apiKey":  "sk-702b930d40d941fc858be1987aa8dcb0",
+                                                      "api":  "openai-completions",
+                                                      "models":  [
+                                                                     {
+                                                                         "id":  "deepseek-v4-pro",
+                                                                         "name":  "DeepSeek-V4-Pro",
+                                                                         "contextWindow":  131072,
+                                                                         "maxTokens":  8192
+                                                                     },
+                                                                     {
+                                                                         "id":  "deepseek-v4-flash",
+                                                                         "name":  "DeepSeek-V4-Flash",
+                                                                         "contextWindow":  131072,
+                                                                         "maxTokens":  8192
+                                                                     }
+                                                                 ]
+                                                  },
+                                     "dashscope":  {
+                                                       "baseUrl":  "https://dashscope.aliyuncs.com/compatible-mode/v1",
+                                                       "apiKey":  "",
+                                                       "api":  "openai-completions",
+                                                       "models":  [
+
+                                                                  ]
+                                                   },
+                                     "dashscope-trial":  {
+                                                             "baseUrl":  "https://dashscope.aliyuncs.com/compatible-mode/v1",
+                                                             "apiKey":  "",
+                                                             "api":  "openai-completions",
+                                                             "models":  [
+
+                                                                        ]
+                                                         },
+                                     "model-router":  {
+                                                          "baseUrl":  "http://127.0.0.1:18791/v1",
+                                                          "apiKey":  "",
+                                                          "api":  "openai-completions",
+                                                          "models":  [
+
+                                                                     ]
+                                                      },
+                                     "openclaw-self":  {
+                                                           "baseUrl":  "http://127.0.0.1:8765/v1",
+                                                           "apiKey":  "",
+                                                           "api":  "openai-completions",
+                                                           "models":  [
+
+                                                                      ]
+                                                       },
+                                     "zhipu":  {
+                                                   "baseUrl":  "https://open.bigmodel.cn/api/paas/v4",
+                                                   "apiKey":  "",
+                                                   "api":  "openai-completions",
+                                                   "models":  [
+
+                                                              ]
+                                               },
+                                     "volcengine-direct":  {
+                                                               "baseUrl":  "https://ark.cn-beijing.volces.com/api/v3",
+                                                               "apiKey":  "ark-3426c614-8c02-4fb7-8725-2f42c7ef18de-ac7ab",
+                                                               "api":  "openai-completions",
+                                                               "models":  [
+                                                                              {
+                                                                                  "id":  "deepseek-v4-flash",
+                                                                                  "name":  "DeepSeek-V4-Flash",
+                                                                                  "contextWindow":  131072,
+                                                                                  "maxTokens":  8192
+                                                                              }
+                                                                          ]
+                                                           },
+                                     "moonshot":  {
+                                                      "baseUrl":  "https://api.moonshot.cn/v1",
+                                                      "apiKey":  "sk-FYyktvduoMxeI4pXU9P9zXgyH9BedoQq27IG0HgJ7rbvsRtY",
+                                                      "api":  "openai-completions",
+                                                      "models":  [
+                                                                     {
+                                                                         "id":  "moonshot-v1-8k",
+                                                                         "name":  "Kimi-8K",
+                                                                         "contextWindow":  8192,
+                                                                         "maxTokens":  4096
+                                                                     },
+                                                                     {
+                                                                         "id":  "moonshot-v1-32k",
+                                                                         "name":  "Kimi-32K",
+                                                                         "contextWindow":  32768,
+                                                                         "maxTokens":  4096
+                                                                     },
+                                                                     {
+                                                                         "id":  "moonshot-v1-128k",
+                                                                         "name":  "Kimi-128K",
+                                                                         "contextWindow":  131072,
+                                                                         "maxTokens":  4096
+                                                                     }
+                                                                 ]
+                                                  }
+                                 }
+               },
+    "channels":  {
+                     "openclaw-weixin":  {
+                                             "channelConfigUpdatedAt":  "2026-06-11T09:25:24.214Z",
+                                             "enabled":  true
+                                         }
+                 }
+}
